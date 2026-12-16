@@ -12,6 +12,10 @@ CODEMARK 3D is an open-world Royal Anime fantasy RPG and 3D Asset Studio, built 
 
 ## CodeMark 3D Studio
 
+[Launch AI Studio V2](https://sukonik.github.io/codemark3d/studio/v2/) · [V2 setup and capabilities](studio/v2/README.md)
+
+V2 connects the pinned Diffusers.js browser preview for Bonsai text generation and Qwen reference editing, plus GLB/OBJ preview and an optional loopback-only TripoSR companion. Multi-GB downloads require consent; hardware inference remains unverified. V1 stays available.
+
 [Launch Studio V1.0](https://sukonik.github.io/codemark3d/studio/) · [Studio source and capabilities](studio/README.md)
 
 Local procedural text-selected assets, image palette or convex silhouette input, live orbit preview, PNG/GLB/JSON exports. Neural text/image-to-3D is not implemented. Deployment and visual QA pending.

@@ -27,6 +27,10 @@ jobs:
           cp index.html _site/
           cp -R versions _site/
           test -s studio/index.html
+          test -s studio/v2/index.html
+          node --input-type=module --check < studio/v2/image.js
+          node --input-type=module --check < studio/v2/viewer.js
+          python -m py_compile tools/studio_companion.py
           cp -R studio _site/
           if [ -d shared ]; then cp -R shared _site/; fi
           touch _site/.nojekyll
