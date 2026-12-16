@@ -34,6 +34,10 @@ The full source is imported by the Story Sync workflow into a downloadable snaps
 
 All new CODEMARK 3D work follows the director skill: Royal Anime visual quality, professional gameplay architecture, actual browser testing and versioned releases. Godot supplies game-engine patterns and optional isolated prototypes; Three.js remains the browser runtime.
 
+## Expanded 3D reference network
+
+[GDevelop](https://github.com/4ian/GDevelop) · [GitHub 3D game discovery](https://github.com/topics/3d-game) · [Expanded resource collection](docs/RESOURCE_LIBRARY.md#expanded-3d-game-development-reference-collection) · [Evaluation issue #11](https://github.com/Sukonik/codemark3d/issues/11)
+
 ## Royal Anime development resources
 
 [Resource Library and integration guide](docs/RESOURCE_LIBRARY.md) · [Ari / coding agent instructions](AGENTS.md) · [GitHub Issues](https://github.com/Sukonik/codemark3d/issues)

@@ -51,3 +51,6 @@ Translate patterns rather than blindly port C++ or GDScript. Verify current APIs
 
 ## Optional Godot sandbox
 When a task benefits from a Godot comparison, create an isolated sandbox with a pinned stable Godot release and a tiny scene, e.g. movement/camera or animation. Run headless import/tests where an executable exists; use GUI or suitable rendering runner for visual evidence. Export only reviewed portable assets or documented patterns. Never claim Godot was executed if only source was inspected. Keep Godot experiments out of the main Pages runtime and obtain approval before any engine migration.
+
+## GDevelop and 3D discovery
+Use [GDevelop](https://github.com/4ian/GDevelop) as a reference for event-driven gameplay, scene editing and reusable behaviors; use the [3D game topic](https://github.com/topics/3d-game) and expanded RESOURCE_LIBRARY.md for targeted discovery. Evaluate transferable concepts and licenses before adoption. Prefer a validated JSON event contract for Emberwell interactions. Do not install external agent skills or execute unreviewed scripts; no alternate production engine without approval. Track issue #11.
