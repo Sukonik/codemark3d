@@ -10,6 +10,18 @@ CODEMARK 3D is an open-world Royal Anime fantasy RPG and 3D Asset Studio, built 
 
 **Planned deployment:** https://sukonik.github.io/codemark3d/
 
+## Playable version archive
+
+| Build | Source | Browser preview | Status |
+|---|---|---|---|
+| Interactive V1: Emberwell | [Source](versions/v1/index.html) | [Play V1](https://sukonik.github.io/codemark3d/versions/v1/) | Prototype committed; deployment and browser testing pending |
+
+V1 combines the initial First Light, Traveler and Found Your House experiments into a playable vertical slice. Third-person is the default; switch to first person with V or the camera button. Use WASD/arrows or touch controls, drag to look, Shift to run and E to inspect landmarks. Character DNA can be customized, saved locally and exported as JSON.
+
+The procedural character, town layout and architecture are provisional, not final Royal Anime assets or a complete conversion of Edition 1. The hall, Old Brewery and Shrine of the First Mark are grounded in the original [world bible](https://github.com/Sukonik/codemark/blob/main/docs/lore/world.md). Interiors, quests, advanced character rigging, Rapier and WebGPU remain planned. This prototype uses Three.js WebGL rendering and basic collision checks.
+
+Every subsequent version must retain its own archive URL and be added to this table with its source, preview and verification status.
+
 ## Navigation
 
 [Vision](#vision) | [Technology](#technology) | [Development tracks](#development-tracks) | [Gameplay](#gameplay) | [Studios](#development-studios) | [Roadmap](#release-roadmap) | [First steps](#first-steps) | [Alpha acceptance](#alpha-acceptance) | [Quality](#quality-and-governance)
