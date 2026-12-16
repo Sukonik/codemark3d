@@ -10,6 +10,12 @@ CODEMARK 3D is an open-world Royal Anime fantasy RPG and 3D Asset Studio, built 
 
 **Planned deployment:** https://sukonik.github.io/codemark3d/
 
+## CodeMark 3D Studio
+
+[Launch Studio V1.0](https://sukonik.github.io/codemark3d/studio/) · [Studio source and capabilities](studio/README.md)
+
+Local procedural text-selected assets, image palette or convex silhouette input, live orbit preview, PNG/GLB/JSON exports. Neural text/image-to-3D is not implemented. Deployment and visual QA pending.
+
 ## Playable version archive
 
 | Build | Source | Browser preview | Status |
