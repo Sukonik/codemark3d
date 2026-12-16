@@ -18,3 +18,6 @@ Import standalone GLB or OBJ directly, including meshes produced externally. OBJ
 
 ## Release verification
 Browser UI and model provider integration are experimental. CI syntax checks and a Pages deployment are not proof of GPU inference. ComfyUI and TRELLIS remain optional future providers. V1 remains unchanged.
+
+## V2.0.1 render activity
+Live elapsed and stage timers, compatibility/loading/preparation/inference/finalization status, indeterminate activity bar, estimated first uncached transfer time at an example 100 Mbps, and a remaining inference estimate based on up to five successful same-model, same-resolution, same-reference-mode render timings stored on this browser. No fabricated percentages or first-render GPU ETA. Estimates exclude other stages and may vary. GPU inference remains unverified.
