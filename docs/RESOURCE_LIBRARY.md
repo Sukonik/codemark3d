@@ -8,6 +8,7 @@ Repository metadata inspected December 16, 2026. License identifiers below are p
 
 | Resource | Role / integration | Status and license | Issue |
 |---|---|---|---|
+| [Godot](https://github.com/godotengine/godot) | Reference scenes, character controllers, animation, navigation, UI and optional isolated prototypes; translate patterns to Three.js | Reference; MIT metadata | #1, #5, #7, #9 |
 | [Three.js](https://github.com/mrdoob/three.js) | Rendering, GLTFLoader, animation mixer, cameras, materials and shadows; pin npm three | Core; MIT | #1 |
 | [Vite](https://github.com/vitejs/vite) | ES modules, build and repository-relative Pages base | Adopt; MIT | #1 |
 | [Three-VRM](https://github.com/pixiv/three-vrm) | Install @pixiv/three-vrm compatible with three; register VRMLoaderPlugin, load VRM, update humanoid and springs each frame | Priority; MIT | #2 |

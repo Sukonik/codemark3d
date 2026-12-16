@@ -3,6 +3,9 @@
 ## Mission
 Build Royal Anime 3D, prioritizing Found Your House and Emberwell Town 1. Preserve V1 and the original CODEMARK repository. Third-person is default; first-person is optional.
 
+## Required director skill
+Read and apply [.agents/skills/3js-game-director/SKILL.md](.agents/skills/3js-game-director/SKILL.md) for every CODEMARK 3D implementation and review. Use Godot as a reference or isolated optional sandbox; Three.js remains the primary runtime.
+
 ## Required reading
 - README.md
 - docs/RESOURCE_LIBRARY.md

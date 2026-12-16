@@ -28,6 +28,12 @@ Source snapshot: [CODEMARK f80df84e](https://github.com/Sukonik/codemark/tree/f8
 
 The full source is imported by the Story Sync workflow into a downloadable snapshot artifact, preserving original data, documentation, draft status and license. The 3D runtime does not yet consume these files. See [Story Sync Actions](https://github.com/Sukonik/codemark3d/actions/workflows/story-sync.yml). A successful workflow is required before claiming the snapshot is available.
 
+## 3JS Game Director / Godot
+
+[Director skill](.agents/skills/3js-game-director/SKILL.md) · [Godot source](https://github.com/godotengine/godot)
+
+All new CODEMARK 3D work follows the director skill: Royal Anime visual quality, professional gameplay architecture, actual browser testing and versioned releases. Godot supplies game-engine patterns and optional isolated prototypes; Three.js remains the browser runtime.
+
 ## Royal Anime development resources
 
 [Resource Library and integration guide](docs/RESOURCE_LIBRARY.md) · [Ari / coding agent instructions](AGENTS.md) · [GitHub Issues](https://github.com/Sukonik/codemark3d/issues)
