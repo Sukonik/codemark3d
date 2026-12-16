@@ -4,7 +4,7 @@
 
 CODEMARK 3D is an open-world Royal Anime fantasy RPG and 3D Asset Studio, built with Three.js, JavaScript, HTML5, CSS3, JSON, WebGPU, Rapier and glTF/GLB.
 
-**Status:** Founding development plan. Implementation and deployment are pending.
+**Status:** V1 interactive prototype deployed and user-confirmed accessible; V2 Royal Anime development planned.
 
 [Original CODEMARK](https://github.com/Sukonik/codemark) · [Play Edition 1](https://sukonik.github.io/codemark/) · [Sprite Studio](https://sukonik.github.io/codemark/sprite-studio/) · [Character Encyclopedia](https://sukonik.github.io/codemark/docs/lore/characters.html) · [RubyPlotLab](https://github.com/Sukonik/RubyPlotLab)
 
@@ -14,7 +14,7 @@ CODEMARK 3D is an open-world Royal Anime fantasy RPG and 3D Asset Studio, built 
 
 | Build | Source | Browser preview | Status |
 |---|---|---|---|
-| Interactive V1: Emberwell | [Source](versions/v1/index.html) | [Play V1](https://sukonik.github.io/codemark3d/versions/v1/) | Prototype committed; deployment and browser testing pending |
+| Interactive V1: Emberwell | [Source](versions/v1/index.html) | [Play V1](https://sukonik.github.io/codemark3d/versions/v1/) | Deployed; user confirmed accessible; visual QA pending |
 
 V1 combines the initial First Light, Traveler and Found Your House experiments into a playable vertical slice. Third-person is the default; switch to first person with V or the camera button. Use WASD/arrows or touch controls, drag to look, Shift to run and E to inspect landmarks. Character DNA can be customized, saved locally and exported as JSON.
 
@@ -27,6 +27,25 @@ Every subsequent version must retain its own archive URL and be added to this ta
 Source snapshot: [CODEMARK f80df84e](https://github.com/Sukonik/codemark/tree/f80df84efe3d622fa1863d33b59f608163eec497).
 
 The full source is imported by the Story Sync workflow into a downloadable snapshot artifact, preserving original data, documentation, draft status and license. The 3D runtime does not yet consume these files. See [Story Sync Actions](https://github.com/Sukonik/codemark3d/actions/workflows/story-sync.yml). A successful workflow is required before claiming the snapshot is available.
+
+## Royal Anime development resources
+
+[Resource Library and integration guide](docs/RESOURCE_LIBRARY.md) · [Ari / coding agent instructions](AGENTS.md) · [GitHub Issues](https://github.com/Sukonik/codemark3d/issues)
+
+| Priority | Development issue |
+|---|---|
+| P0 | [#1 Modular Three.js engine](https://github.com/Sukonik/codemark3d/issues/1) |
+| P0 | [#2 VRM anime characters](https://github.com/Sukonik/codemark3d/issues/2) |
+| P0 | [#3 Character Builder](https://github.com/Sukonik/codemark3d/issues/3) |
+| P0 | [#4 Royal UI](https://github.com/Sukonik/codemark3d/issues/4) |
+| P0 | [#5 Physics and camera](https://github.com/Sukonik/codemark3d/issues/5) |
+| P1 | [#6 Rendering and environment](https://github.com/Sukonik/codemark3d/issues/6) |
+| P1 | [#7 Canonical Emberwell and navigation](https://github.com/Sukonik/codemark3d/issues/7) |
+| P1 | [#8 Asset pipeline](https://github.com/Sukonik/codemark3d/issues/8) |
+| P0 | [#9 Visual QA and deployment](https://github.com/Sukonik/codemark3d/issues/9) |
+| P1 | [#10 Gameplay foundations](https://github.com/Sukonik/codemark3d/issues/10) |
+
+Start with #1 and #9. V2 should prove real Royal Anime character quality, not merely add more primitive geometry.
 
 ## Navigation
 
