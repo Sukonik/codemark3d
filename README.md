@@ -22,6 +22,12 @@ The procedural character, town layout and architecture are provisional, not fina
 
 Every subsequent version must retain its own archive URL and be added to this table with its source, preview and verification status.
 
+## Edition 1 story and data synchronization
+
+Source snapshot: [CODEMARK f80df84e](https://github.com/Sukonik/codemark/tree/f80df84efe3d622fa1863d33b59f608163eec497).
+
+The full source is imported by the Story Sync workflow into a downloadable snapshot artifact, preserving original data, documentation, draft status and license. The 3D runtime does not yet consume these files. See [Story Sync Actions](https://github.com/Sukonik/codemark3d/actions/workflows/story-sync.yml). A successful workflow is required before claiming the snapshot is available.
+
 ## Navigation
 
 [Vision](#vision) | [Technology](#technology) | [Development tracks](#development-tracks) | [Gameplay](#gameplay) | [Studios](#development-studios) | [Roadmap](#release-roadmap) | [First steps](#first-steps) | [Alpha acceptance](#alpha-acceptance) | [Quality](#quality-and-governance)

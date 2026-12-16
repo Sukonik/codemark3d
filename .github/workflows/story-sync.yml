@@ -1,0 +1,38 @@
+name: Story Sync
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/story-sync.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Sukonik/codemark
+          ref: main
+          path: upstream
+          persist-credentials: false
+      - name: Collect complete story and gameplay source
+        run: |
+          mkdir -p snapshot
+          cp -R upstream/data upstream/docs snapshot/
+          cp upstream/CodeMarkLore.md upstream/LICENSE snapshot/
+          git -C upstream rev-parse HEAD > snapshot/SOURCE_COMMIT.txt
+          python - <<'PY'
+          import pathlib, json
+          root = pathlib.Path('snapshot')
+          files = sorted(root.rglob('*.json'))
+          for p in files:
+              json.loads(p.read_text(encoding='utf-8-sig'))
+          print(f'Validated {len(files)} JSON files')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: codemark-edition1-story-data
+          path: snapshot/
+          retention-days: 30
